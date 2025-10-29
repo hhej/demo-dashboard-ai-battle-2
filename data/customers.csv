@@ -1,0 +1,95 @@
+customer_id,persona,occupation,province,tenure_m,credit_card_user,income_tier,avg_monthly_income,credit_limit
+CUST_00034,sme,Designer,Khon Kaen,174,1,high,171783.21,170318
+CUST_00400,new_merchant,Teacher,Khon Kaen,137,0,high,102654.15,500000
+CUST_00239,salaried,Teacher,Phuket,28,0,mid,58843.76,138157
+CUST_00413,young_salaried,Driver,Phuket,110,0,mid,50937.85,108216
+CUST_00065,salaried,Designer,Khon Kaen,91,1,mid,38815.0,39389
+CUST_00422,young_salaried,Teacher,Phuket,103,0,mid,43684.17,170527
+CUST_00414,freelancer,Engineer,Bangkok,209,1,low,17493.76,28985
+CUST_00182,sme,Engineer,Phuket,111,0,high,90498.04,367468
+CUST_00264,gig,Merchant,Nakhon Ratchasima,102,1,mid,34647.32,83707
+CUST_00322,new_merchant,Merchant,Khon Kaen,92,0,high,103582.27,393722
+CUST_00159,freelancer,Driver,Nakhon Ratchasima,55,0,low,14346.85,63772
+CUST_00487,established_merchant,Designer,Khon Kaen,193,0,high,126777.72,305101
+CUST_00426,young_salaried,Developer,Phuket,108,0,mid,49703.74,173549
+CUST_00467,young_salaried,Merchant,Khon Kaen,226,0,mid,34128.22,101059
+CUST_00476,new_merchant,Clerk,Chiang Mai,159,0,mid,62001.04,246946
+CUST_00048,freelancer,Teacher,Nakhon Ratchasima,15,1,low,27769.67,127243
+CUST_00057,established_merchant,Teacher,Phuket,67,1,mid,34901.75,177394
+CUST_00030,sme,Merchant,Phuket,210,1,mid,53643.38,91517
+CUST_00004,freelancer,Driver,Nakhon Ratchasima,116,0,low,29895.49,94833
+CUST_00345,freelancer,Teacher,Khon Kaen,4,0,mid,33565.29,150349
+CUST_00240,salaried,Engineer,Chiang Mai,110,0,mid,50994.35,127735
+CUST_00458,salaried,Merchant,Nakhon Ratchasima,154,1,mid,42747.28,155913
+CUST_00002,salaried,Developer,Bangkok,115,0,mid,41860.47,35468
+CUST_00051,salaried,Engineer,Bangkok,109,0,mid,50937.74,37454
+CUST_00097,salaried,Designer,Phuket,202,0,mid,55934.6,306432
+CUST_00421,established_merchant,Designer,Nakhon Ratchasima,25,0,high,82160.15,412005
+CUST_00255,salaried,Developer,Phuket,138,1,mid,47473.14,254743
+CUST_00011,salaried,Clerk,Chiang Mai,93,0,mid,30849.4,110087
+CUST_00109,gig,Developer,Chiang Mai,120,1,low,18978.27,113226
+CUST_00232,freelancer,Developer,Chiang Mai,101,0,low,18609.44,56409
+CUST_00083,established_merchant,Merchant,Khon Kaen,40,1,mid,68004.59,133821
+CUST_00054,new_merchant,Driver,Bangkok,136,1,high,112692.27,298539
+CUST_00481,sme,Clerk,Phuket,158,1,high,84545.66,397061
+CUST_00177,salaried,Driver,Khon Kaen,136,0,mid,35444.73,118039
+CUST_00308,sme,Teacher,Khon Kaen,24,1,high,81015.47,213059
+CUST_00134,sme,Developer,Nakhon Ratchasima,109,1,mid,32516.95,50512
+CUST_00115,salaried,Developer,Chiang Mai,95,0,mid,39578.36,123856
+CUST_00441,salaried,Clerk,Phuket,67,0,mid,50566.67,172787
+CUST_00270,freelancer,Designer,Nakhon Ratchasima,228,1,mid,31771.42,166751
+CUST_00364,gig,Engineer,Nakhon Ratchasima,220,1,mid,36531.03,158006
+CUST_00190,salaried,Engineer,Bangkok,26,1,mid,30919.24,141983
+CUST_00094,young_salaried,Clerk,Bangkok,59,0,high,70723.56,237163
+CUST_00215,salaried,Designer,Khon Kaen,39,1,mid,52343.23,30700
+CUST_00389,young_salaried,Driver,Khon Kaen,195,1,mid,49084.68,232217
+CUST_00005,sme,Engineer,Khon Kaen,222,0,high,84073.01,170541
+CUST_00344,freelancer,Merchant,Khon Kaen,134,0,low,14940.14,30012
+CUST_00000,sme,Clerk,Chiang Mai,228,0,low,6744.0,6236
+CUST_00340,young_salaried,Teacher,Bangkok,56,0,mid,36016.52,107231
+CUST_00086,established_merchant,Developer,Nakhon Ratchasima,116,0,high,97008.27,449869
+CUST_00263,young_salaried,Merchant,Bangkok,32,0,mid,45910.4,77683
+CUST_00418,new_merchant,Engineer,Khon Kaen,170,1,mid,56956.19,199689
+CUST_00376,freelancer,Engineer,Bangkok,97,0,low,24561.42,143184
+CUST_00339,freelancer,Clerk,Nakhon Ratchasima,83,1,low,15100.52,76797
+CUST_00365,salaried,Engineer,Chiang Mai,129,0,mid,40323.4,34874
+CUST_00185,gig,Engineer,Khon Kaen,180,0,low,20171.51,83299
+CUST_00113,salaried,Engineer,Bangkok,78,0,mid,47551.89,112319
+CUST_00022,salaried,Developer,Chiang Mai,188,0,mid,52942.78,186261
+CUST_00471,salaried,Designer,Nakhon Ratchasima,2,0,mid,43499.74,67022
+CUST_00366,salaried,Merchant,Bangkok,23,0,mid,49328.67,240622
+CUST_00117,young_salaried,Developer,Chiang Mai,198,0,mid,50448.4,97104
+CUST_00432,young_salaried,Designer,Nakhon Ratchasima,161,0,mid,41504.63,188587
+CUST_00063,sme,Clerk,Bangkok,170,0,high,112023.5,500000
+CUST_00277,salaried,Merchant,Khon Kaen,231,0,mid,51459.28,51339
+CUST_00074,salaried,Engineer,Khon Kaen,51,0,mid,45817.47,95003
+CUST_00102,sme,Developer,Chiang Mai,103,1,mid,56983.44,51368
+CUST_00356,established_merchant,Engineer,Khon Kaen,17,1,mid,61390.51,41140
+CUST_00001,salaried,Developer,Phuket,220,0,mid,47336.97,125087
+CUST_00258,established_merchant,Merchant,Khon Kaen,63,1,mid,62918.46,196992
+CUST_00343,freelancer,Teacher,Phuket,33,0,low,13771.03,47259
+CUST_00333,young_salaried,Clerk,Phuket,151,0,mid,47300.86,239685
+CUST_00007,young_salaried,Developer,Phuket,110,0,mid,53659.24,172557
+CUST_00475,salaried,Driver,Khon Kaen,65,1,low,29990.26,82223
+CUST_00156,salaried,Merchant,Khon Kaen,96,1,mid,47036.57,63739
+CUST_00440,gig,Teacher,Khon Kaen,19,1,low,17831.59,103974
+CUST_00237,salaried,Designer,Khon Kaen,157,0,mid,39773.08,128303
+CUST_00096,salaried,Driver,Nakhon Ratchasima,135,0,mid,55592.49,207874
+CUST_00175,young_salaried,Developer,Khon Kaen,94,0,mid,57098.4,205323
+CUST_00247,new_merchant,Designer,Phuket,83,0,low,15545.59,11204
+CUST_00218,gig,Developer,Nakhon Ratchasima,53,1,low,22702.71,54705
+CUST_00122,freelancer,Driver,Chiang Mai,23,0,mid,30861.77,126295
+CUST_00015,sme,Developer,Khon Kaen,46,0,high,135844.25,500000
+CUST_00066,sme,Engineer,Khon Kaen,25,1,high,70948.96,352840
+CUST_00090,sme,Engineer,Phuket,154,0,low,28165.65,47564
+CUST_00101,sme,Designer,Nakhon Ratchasima,73,0,high,107057.95,498262
+CUST_00103,sme,Merchant,Nakhon Ratchasima,213,1,high,90323.87,75063
+CUST_00141,sme,Merchant,Phuket,200,0,high,95826.8,310881
+CUST_00201,sme,Driver,Bangkok,105,0,high,107934.3,436154
+CUST_00257,sme,Developer,Phuket,117,0,high,74587.47,71193
+CUST_00286,sme,Clerk,Khon Kaen,126,1,mid,67185.52,160144
+CUST_00319,sme,Teacher,Phuket,55,0,high,86006.03,157681
+CUST_00328,sme,Driver,Phuket,52,1,high,74865.87,278294
+CUST_00351,sme,Developer,Bangkok,23,0,mid,50613.22,86510
+CUST_00410,sme,Designer,Bangkok,204,0,low,23826.43,96613
+CUST_00468,sme,Merchant,Khon Kaen,220,0,high,96790.3,118685
